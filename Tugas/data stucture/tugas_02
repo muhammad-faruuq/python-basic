@@ -1,0 +1,31 @@
+# TUGAS 1
+# tugas bikin list
+piket_hari_ini =["muhammad","nizar",  "ucok",]
+
+print("----Piket Hari Ini----")
+for i in piket_hari_ini:
+    print("-", i)
+
+# tugas 02
+daftar_rukun_islam =[
+    "syahadat",
+    "sholat",
+    "zakat",
+    "puasa",
+    "haji",
+]
+print("--Rukun Islam--")
+for i in range(len(daftar_rukun_islam)):
+    print(f"{i + 1}.{daftar_rukun_islam[i]}")
+
+# tugas 03
+kitab_Pelajaran = {}
+
+# tugas 04
+biodata = {
+    'nama': 'NIRRA',
+    'kelas': 'X-B',
+    'hafalan_juz': 5
+}
+for key, isi in biodata.items():
+    print(f"{key} -> {isi}")

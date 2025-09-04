@@ -1,0 +1,72 @@
+# ("==== PROFIL DIGITAL KAMUU ====!/n")
+nama = input(" Nama lengkap: ")
+umur = input(" Umur: ")
+kelas = input(" Kelas: ")
+cita_cita = input(" Cita-cita atau profesi impian: ")
+hobi = input(" Hobi favorit: ")
+belajar_waktu = input(" Lebih suka belajar pagi atau malam? ")
+
+# 2. Pilihan gaya digital
+print("\nPilih tipe gaya digital kamu (ketik angkanya aja):")
+print("1. Wibu (Anak anime banget)")
+print("2. Gamer (Ranked jalan terus)")
+print("3. K-Popers (Ngikutin gaya Korea)")
+print("4. Anak konten (Tiktoker/Youtuber wannabe)")
+print("5. Anak nongki (Yang penting ngumpul)")
+
+gaya = input("Pilihan kamu: ")
+
+# 3. Pertanyaan tambahan
+pertanyaan_tambahan = ""
+jawaban_tambahan = ""
+
+if gaya == "1":
+    pertanyaan_tambahan = "Siapa waifu atau husbando kamu?"
+elif gaya == "2":
+    pertanyaan_tambahan = "Game favorit kamu apa?"
+elif gaya == "3":
+    pertanyaan_tambahan = "Siapa bias kamu?"
+elif gaya == "4":
+    pertanyaan_tambahan = "Platform favorit kamu? TikTok? YouTube?"
+elif gaya == "5":
+    pertanyaan_tambahan = "Nongkrong paling sering di mana?"
+else:
+    pertanyaan_tambahan = "Pilihan tidak dikenal, jadi tidak ada pertanyaan tambahan."
+
+if pertanyaan_tambahan != "Pilihan tidak dikenal, jadi tidak ada pertanyaan tambahan.":
+    jawaban_tambahan = input(f" {pertanyaan_tambahan} ")
+
+# 4. Pertanyaan bonus
+bonus = input("\n Apakah teman di sebelah kamu bau? (ya/tidak): ")
+
+# Cetak hasil lucu
+print("\n==== HASIL INTERVIEW KAMU ====")
+print(f" Nama: {nama}")
+print(f" Umur: {umur} tahun")
+print(f" Kelas: {kelas}")
+print(f" Cita-cita: {cita_cita}")
+print(f" Hobi: {hobi}")
+print(f" Belajar lebih suka: {belajar_waktu}")
+print(f" Gaya digital: ", end="")
+
+gaya_dict = {
+    "1": "Wibu (Anak anime banget)",
+    "2": "Gamer (Ranked jalan terus)",
+    "3": "K-Popers (Ngikutin gaya Korea)",
+    "4": "Anak konten (Tiktoker/Youtuber wannabe)",
+    "5": "Anak nongki (Yang penting ngumpul)"
+}
+print(gaya_dict.get(gaya, "Gaya tidak dikenal"))
+
+if jawaban_tambahan:
+    print(f" Jawaban tambahan: {jawaban_tambahan}")
+
+# Hasil bonus lucu
+if bonus.lower() == "ya":
+    print(" Wah, kasihan banget! Cepet kasih parfum tuh.")
+elif bonus.lower() == "tidak":
+    print(" Mantap! Temen kamu lulus uji hidung.")
+else:
+    print(" Jawaban gak jelas, tapi semoga hidung kamu baik-baik aja.")
+
+print("\nTerima kasih udah isi data. Jangan lupa senyum ")
